@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Carlos Cardoso Cabeleireiros | Salão de beleza em Mogi Guaçu</title>
+<meta name="description" content="Carlos Cardoso Cabeleireiros, no Centro de Mogi Guaçu. Nota 5,0 no Google. Marque seu horário pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Epilogue:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--preto:#0f0f12;--azul:#1b2a47;--marfim:#f3efe6;--champ:#c9a66b;--champ-c:#6b4f1f;--cara:#a8602a;--texto:#1a1a1d;--m:20px;--sec:76px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+html,body{overflow-x:clip}
+body{background:var(--marfim);color:var(--texto);font:400 17px/1.6 "Epilogue",system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.04}
+.wrap{padding-inline:var(--m);max-width:1240px;margin-inline:auto}
+.sec{padding-block:var(--sec)}
+.rot{font:600 12px/1 "Epilogue",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--champ-c);display:block;margin-bottom:18px}
+.escuro{background:var(--preto);color:#ece6d8}
+.azul{background:var(--azul);color:#ece6d8}
+.escuro .rot,.azul .rot,.topo .rot{color:var(--champ)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--champ);color:var(--preto);font:600 15px/1 "Epilogue",sans-serif;letter-spacing:.05em;text-decoration:none;border:1px solid var(--champ)}
+.btn.vazado{background:transparent;color:inherit;border-color:currentColor}
+.escuro .btn.vazado,.topo .btn.vazado,.azul .btn.vazado{color:#ece6d8}
+/* facetas: parede de diamantes da recepção */
+.facetas{height:34px;background-color:var(--preto);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34' viewBox='0 0 68 34'%3E%3Cpath d='M0 34L17 0l17 34L51 0l17 34M0 0l34 34L68 0' fill='none' stroke='%23c9a66b' stroke-opacity='.55' stroke-width='1'/%3E%3C/svg%3E");background-size:68px 34px}
+.facetas.claro{background-color:var(--marfim);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='34' viewBox='0 0 68 34'%3E%3Cpath d='M0 34L17 0l17 34L51 0l17 34M0 0l34 34L68 0' fill='none' stroke='%236b4f1f' stroke-opacity='.4' stroke-width='1'/%3E%3C/svg%3E")}
+/* barra */
+.barra{position:sticky;top:0;z-index:20;background:var(--preto);color:#ece6d8;border-bottom:1px solid rgba(201,166,107,.35)}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.marca{font:400 20px/1.05 "DM Serif Display",serif;text-decoration:none;color:var(--champ)}
+.marca small{display:block;font:500 9px/1.3 "Epilogue",sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#bdb4a2;margin-top:3px}
+.barra nav{display:none;gap:26px;font-size:14px;letter-spacing:.04em}
+.barra nav a{text-decoration:none;padding:6px 0;border-bottom:1px solid transparent}
+.barra .btn{min-height:44px;padding:0 16px;font-size:13px}
+.fixo{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;min-height:54px;transform:translateY(170%);transition:transform 260ms cubic-bezier(.23,1,.32,1);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.fixo.on{transform:none}
+/* topo */
+.topo{background:var(--preto);color:#ece6d8;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo-foto{position:relative;order:-1;height:min(118vw,580px);overflow:hidden}
+.topo-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.topo-foto::after{content:"";position:absolute;inset:auto 0 0 0;height:90px;background:linear-gradient(transparent,var(--preto))}
+.topo-txt{padding:30px var(--m) 60px}
+.topo h1{font-size:clamp(50px,14.5vw,92px);color:#f6f0e2}
+.topo h1 em{color:var(--champ)}
+.topo p.sub{margin:22px 0 30px;max-width:32ch;font-size:19px;font-weight:300;color:#e0d9c8}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.nota{display:flex;gap:14px;align-items:baseline;margin-top:34px;padding-top:20px;border-top:1px solid rgba(201,166,107,.4);font-size:15px;color:#d5ccb9}
+.nota strong{font:400 46px/1 "DM Serif Display",serif;color:var(--champ)}
+/* vitrine */
+.cab{max-width:46ch}
+.cab h2{font-size:clamp(40px,10vw,64px);margin-bottom:16px}
+.cab p{color:#3d3a33}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;margin-top:40px}
+.card{background:var(--preto);color:#ece6d8;display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:4/5;background:#222}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:22px 22px 26px;border-top:3px solid var(--champ)}
+.card .num{font:600 12px/1 "Epilogue",sans-serif;letter-spacing:.2em;color:var(--champ)}
+.card h3{font-size:30px;margin:10px 0 8px;color:#f6f0e2}
+.card p{font-size:16px;color:#cfc7b5;margin-bottom:16px}
+.card a.lk{font-weight:600;text-decoration:none;color:var(--champ);border-bottom:2px solid var(--champ);padding-bottom:2px;display:inline-block;min-height:28px}
+/* salão */
+.salao{display:grid;grid-template-columns:minmax(0,1fr);gap:36px}
+.salao h2{font-size:clamp(36px,9vw,56px);margin-bottom:20px}
+.salao .p1{margin-bottom:14px;max-width:44ch;color:#d5ccb9}
+.salao .pic img{width:100%}
+.frase{font:400 clamp(28px,7.2vw,46px)/1.14 "DM Serif Display",serif;color:#f6f0e2;margin-top:6px}
+.salao .duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.salao .duas .pic{aspect-ratio:3/4}
+.salao .duas img{width:100%;height:100%;object-fit:cover}
+/* faixa de frase */
+.faixa{background:var(--champ);color:var(--preto);text-align:center}
+.faixa p{font:400 clamp(26px,6.6vw,44px)/1.15 "DM Serif Display",serif;max-width:22ch;margin:0 auto}
+.faixa small{display:block;margin-top:16px;font:600 12px/1 "Epilogue",sans-serif;letter-spacing:.2em;text-transform:uppercase}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:34px}
+.gal .pic{aspect-ratio:3/4}
+.gal .pic img{width:100%;height:100%;object-fit:cover}
+.gal .larga{grid-column:1/-1}
+.gal .larga .pic{aspect-ratio:16/10}
+/* depoimentos */
+.dep{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:34px}
+.dep figure{border-top:1px solid rgba(201,166,107,.5);padding-top:20px}
+.dep blockquote{font:400 22px/1.32 "DM Serif Display",serif;color:#f6f0e2;white-space:pre-line}
+.dep figcaption{margin-top:14px;font-size:14px;letter-spacing:.06em;color:#cfc6b3}
+.dep .est{color:var(--champ);letter-spacing:.2em;font-size:15px;display:block;margin-bottom:10px}
+.azul h2,.escuro h2{font-size:clamp(38px,9.5vw,60px)}
+/* pedido */
+.pedido{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.pedido h2{font-size:clamp(38px,9.5vw,60px);margin-bottom:14px}
+[data-pedido]{background:#fbf9f3;padding:26px 20px;border:1px solid rgba(26,26,29,.25)}
+[data-pedido] fieldset{border:0;padding:0;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:20px}
+[data-pedido] legend{font:400 28px/1.1 "DM Serif Display",serif;margin-bottom:14px;padding:0}
+[data-pedido] fieldset label{display:flex;align-items:center;padding:10px 12px;border:1px solid rgba(26,26,29,.4);font-size:15px;line-height:1.25}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--preto);color:#f6f0e2;border-color:var(--preto)}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--champ-c);outline-offset:2px}
+[data-pedido] label[for=det]{display:block;font-size:15px;margin-bottom:6px}
+[data-pedido] input[type=text]{padding:0 12px;border:1px solid rgba(26,26,29,.4);background:#fff;font-family:inherit;color:var(--texto)}
+[data-pedido] [data-msg]{margin:18px 0;padding:14px;border-left:3px solid var(--champ-c);background:rgba(107,79,31,.08);font-size:15px}
+[data-pedido] .btn{width:100%}
+/* dúvidas */
+.duv{max-width:760px;margin-top:30px}
+details{border-bottom:1px solid rgba(26,26,29,.3)}
+details:first-child{border-top:1px solid rgba(26,26,29,.3)}
+summary{font:400 23px/1.2 "DM Serif Display",serif;padding-block:14px}
+details p{padding:0 0 20px;max-width:60ch;color:#3d3a33}
+/* onde */
+.hor{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.hor h2{font-size:clamp(38px,9.5vw,60px);margin-bottom:18px}
+.hor address{font-style:normal;margin-bottom:22px;font-size:18px}
+.hor .tel{display:block;font:400 32px/1.2 "DM Serif Display",serif;color:var(--champ);margin-bottom:22px;text-decoration:none}
+.hor .pic img{width:100%}
+footer.rod{background:var(--preto);color:#a99f8b;font-size:14px;padding:0 var(--m) 96px;border-top:1px solid rgba(201,166,107,.2)}
+footer.rod p{max-width:1240px;margin:0 auto;padding-top:22px}
+@media (min-width:760px){
+ :root{--m:40px;--sec:110px}
+ .vit{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+ .vit .card:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}
+ .vit .card:last-child:nth-child(odd) .pic{flex:1;aspect-ratio:auto;min-height:420px}
+ .vit .card:last-child:nth-child(odd) .tx{flex:1;align-self:center;border-top:0;border-left:3px solid var(--champ)}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+ .gal .larga{grid-column:span 2}
+ .gal .larga .pic{aspect-ratio:auto;height:100%}
+ .gal .pic{aspect-ratio:1/1.1}
+ .dep{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 40px}
+}
+@media (min-width:900px){
+ .barra nav{display:flex}
+ .fixo{display:none}
+ footer.rod{padding-bottom:34px}
+ .topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:calc(100vh - 64px);max-height:900px}
+ .topo-foto{order:2;height:auto}
+ .topo-foto img{object-position:50% 70%}
+ .topo-foto::after{inset:0 auto 0 0;width:120px;height:auto;background:linear-gradient(90deg,var(--preto),transparent)}
+ .topo-txt{align-self:center;padding:60px 40px 60px max(var(--m),calc((100vw - 1240px)/2))}
+ .topo .topo-in{max-width:560px}
+ .vit{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .vit .card{grid-column:span 2}
+ .vit .card:nth-child(4),.vit .card:nth-child(5){grid-column:span 3}
+ .vit .card:last-child:nth-child(odd){grid-column:span 3;flex-direction:column}
+ .vit .card:last-child:nth-child(odd) .pic{aspect-ratio:4/5;min-height:0}
+ .vit .card:last-child:nth-child(odd) .tx{border-left:0;border-top:3px solid var(--champ)}
+ .salao{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+ .pedido{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:70px;align-items:start}
+ .hor{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+}
+</style>
+</head>
+<body>
+<header class="barra">
+ <div class="wrap">
+  <a class="marca" href="#topo">Carlos Cardoso<small>Cabeleireiros</small></a>
+  <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#salao">O salão</a><a href="#galeria">Galeria</a><a href="#horario">Marcar</a><a href="#onde">Onde</a></nav>
+  <a class="btn" data-btn data-botao-topo href="#horario">Marcar horário</a>
+ </div>
+</header>
+
+<main id="topo">
+<section class="topo" aria-label="Abertura">
+ <div class="topo-foto"><img src="img/fachada.jpg" width="1400" height="1867" alt="Fachada do salão com placa preta Carlos Cardoso Cabeleireiros e toldo azul-marinho, vista ao entardecer"></div>
+ <div class="topo-txt"><div class="topo-in">
+  <span class="rot" data-abre="0">Centro · Mogi Guaçu</span>
+  <h1 data-abre="1">Cabelo com<br><em>hora marcada</em><br>e conversa.</h1>
+  <p class="sub" data-abre="2">Corte, mechas e tratamentos com o Carlos. Escolha o que quer e marque pelo WhatsApp.</p>
+  <div class="botoes" data-abre="3" data-cta-topo>
+   <a class="btn" data-btn href="#horario">Monte o seu horário</a>
+   <a class="btn vazado" data-btn href="#servicos">Ver os serviços</a>
+  </div>
+  <p class="nota" data-abre="4"><strong>5,0</strong><span>nota no Google, com 103 avaliações</span></p>
+ </div></div>
+</section>
+<div class="facetas" aria-hidden="true"></div>
+
+<section class="sec" id="servicos">
+ <div class="wrap">
+  <div class="cab"><span class="rot">Serviços</span><h2>O que você pode fazer aqui.</h2><p>Cinco jeitos de cuidar do cabelo, do que as clientes contam no Google e do que aparece nas fotos. Toque no que você quer e a conversa já abre.</p></div>
+  <div class="vit">
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/corte.jpg" width="1050" height="1400" loading="lazy" alt="Cabelo longo castanho com reflexos, visto de costas"></div>
+    <div class="tx"><span class="num">01</span><h3>Corte</h3><p>Um corte pensado para valorizar o seu rosto, como conta uma cliente nas avaliações.</p><a class="lk" href="https://wa.me/5519981392422?text=Oi%2C%20Carlos%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20corte." target="_blank" rel="noopener">Quero marcar</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/mechas.jpg" width="1400" height="1867" loading="lazy" alt="Cabelo longo com mechas caramelo em ondas, visto de costas"></div>
+    <div class="tx"><span class="num">02</span><h3>Mechas e cor</h3><p>Fios com mechas caramelo sobre a base castanha, em ondas soltas.</p><a class="lk" href="https://wa.me/5519981392422?text=Oi%2C%20Carlos%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20mechas%20e%20cor." target="_blank" rel="noopener">Quero marcar</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/flow2.jpg" width="1200" height="1200" loading="lazy" alt="Detalhe de ondas de cabelo caramelo sob luz quente"></div>
+    <div class="tx"><span class="num">03</span><h3>Tratamentos</h3><p>Os tratamentos do salão aparecem nas avaliações das clientes. Pergunte qual serve para o seu cabelo.</p><a class="lk" href="https://wa.me/5519981392422?text=Oi%2C%20Carlos%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20tratamento." target="_blank" rel="noopener">Quero marcar</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/ondas.jpg" width="1050" height="1400" loading="lazy" alt="Pontas onduladas de cabelo com reflexos caramelo"></div>
+    <div class="tx"><span class="num">04</span><h3>Ondas e finalização</h3><p>As pontas em ondas, com brilho e movimento.</p><a class="lk" href="https://wa.me/5519981392422?text=Oi%2C%20Carlos%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%20ondas%20e%20finaliza%C3%A7%C3%A3o." target="_blank" rel="noopener">Quero marcar</a></div></article>
+   <article class="card" data-entra="foto"><div class="pic"><img src="img/conversa.jpg" width="1050" height="1050" loading="lazy" alt="Balcão da recepção do salão, com planta e bancadas claras"></div>
+    <div class="tx"><span class="num">05</span><h3>Conversa antes</h3><p>"Explica tudo que vai fazer", escreveu uma cliente. Chegou com dúvida? Comece por aqui.</p><a class="lk" href="https://wa.me/5519981392422?text=Oi%2C%20Carlos%21%20Vim%20pelo%20site%20e%20quero%20tirar%20uma%20d%C3%BAvida%20antes%20de%20marcar." target="_blank" rel="noopener">Tirar dúvida</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="sec escuro" id="salao">
+ <div class="wrap salao">
+  <div>
+   <span class="rot">O salão</span>
+   <h2>Parede de diamantes e luz quente.</h2>
+   <p class="p1">Na R. Chico de Paula, 915, o salão tem piso branco, painéis em relevo na parede e cadeiras pretas diante do espelho.</p>
+   <p class="frase" data-palavras>Entrou com receio, saiu com o cabelo e a confiança lá em cima.</p>
+  </div>
+  <div>
+   <div data-entra="foto"><div class="pic"><img src="img/salao.jpg" width="1400" height="1050" loading="lazy" alt="Interior do salão com parede de painéis em relevo, cadeiras pretas e quadros preto e branco"></div></div>
+   <div class="duas">
+    <div data-entra="sobe"><div class="pic"><img src="img/balcao.jpg" width="1400" height="1867" loading="lazy" alt="Bancada de madeira clara com orquídea azul e vasos de planta"></div></div>
+    <div data-entra="sobe"><div class="pic"><img src="img/parede.jpg" width="800" height="1050" loading="lazy" alt="Painéis brancos em relevo e quadros na parede do salão"></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec faixa">
+ <div class="wrap"><p>Nota 5,0 em 103 avaliações no Google.</p><small>Cliente que volta</small></div>
+</section>
+
+<section class="sec azul" id="galeria">
+ <div class="wrap">
+  <div class="cab"><span class="rot">Galeria</span><h2>De perto.</h2></div>
+  <div class="gal">
+   <div class="larga" data-entra="foto"><div class="pic"><img src="img/cadeiras.jpg" width="900" height="800" loading="lazy" alt="Cadeiras pretas diante do espelho, com a parede de painéis ao fundo"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/flow1.jpg" width="900" height="1200" loading="lazy" alt="Cabelo longo em ondas caramelo sobre ombro escuro"></div></div>
+   <div data-entra="foto"><div class="pic"><img src="img/flow3.jpg" width="520" height="768" loading="lazy" alt="Cabelo caramelo em ondas, visto de costas, em luz quente"></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec escuro" id="depoimentos">
+ <div class="wrap">
+  <span class="rot">No Google</span>
+  <h2>Quem deu 5 estrelas.</h2>
+  <div class="dep">
+   <figure><span class="est" aria-hidden="true">★★★★★</span><blockquote>Excelente profissional! Atendimento impecável, muito atencioso e cuidadoso em cada detalhe, sempre muito satisfeita com o resultado</blockquote><figcaption>Mariana M., no Google</figcaption></figure>
+   <figure><span class="est" aria-hidden="true">★★★★★</span><blockquote>Me atendeu num domingo, fiquei muito satisfeita com o resultado, profissional detalhista e atencioso. Voltarei mais vezes</blockquote><figcaption>Flor de inverno, no Google</figcaption></figure>
+   <figure><span class="est" aria-hidden="true">★★★★★</span><blockquote>De início fiquei com receio, por nao ter tido
+Experiência boas em outro salão.
+Mas o Carlos, é um excelente profissional
+Explica tudo q vai fazer.
+Superou minha expectativas....
+Com certeza indico ele...</blockquote><figcaption>Flavia D., no Google</figcaption></figure>
+   <figure><span class="est" aria-hidden="true">★★★★★</span><blockquote>Me atendeu maravilhosamente bem...
+Muito atencioso, um excelente profissional...
+Super indico</blockquote><figcaption>Neusa A., no Google</figcaption></figure>
+   <figure style="grid-column:1/-1"><span class="est" aria-hidden="true">★★★★★</span><blockquote>Minha ida ao salão foi uma experiência maravilhosa, me senti super especial, entrei pequenininha, e saí super confiante, minha auto estima foi lá em cima, Carlos além de ser um profissional super competente, é uma pessoa simplesmente maravilhosa, sabe como cortar o cabelo que valoriza seu rosto . Além dos tratamentos que faz , que são igualmente maravilhosos.</blockquote><figcaption>Magah E., no Google</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="horario">
+ <div class="wrap pedido">
+  <div data-entra="sobe">
+   <span class="rot">Marque</span>
+   <h2>Monte o seu horário.</h2>
+   <p style="max-width:34ch;color:#3d3a33">Marque o que você quer fazer. A mensagem já fica escrita e vai direto para o WhatsApp do salão.</p>
+  </div>
+  <form data-pedido="5519981392422" data-oi="Oi, Carlos! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais horários vocês têm?">
+   <fieldset><legend>O que vai ser?</legend>
+    <label><input type="checkbox" value="corte">Corte</label>
+    <label><input type="checkbox" value="mechas e cor">Mechas e cor</label>
+    <label><input type="checkbox" value="tratamento">Tratamento</label>
+    <label><input type="checkbox" value="ondas e finalização">Ondas e finalização</label>
+    <label><input type="checkbox" value="uma conversa antes de decidir">Conversa antes</label>
+   </fieldset>
+   <label for="det">Algum detalhe? (opcional)</label>
+   <input id="det" type="text" maxlength="160" placeholder="Dia da semana, melhor horário">
+   <p data-msg aria-live="polite">Oi, Carlos! Vim pelo site e quero marcar um horário.</p>
+   <a class="btn" data-btn data-envia href="https://wa.me/5519981392422" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+  </form>
+ </div>
+</section>
+
+<section class="sec" id="duvidas" style="padding-top:0">
+ <div class="wrap">
+  <span class="rot">Dúvidas</span>
+  <h2 style="font-size:clamp(38px,9.5vw,60px)">Antes de marcar.</h2>
+  <div class="duv">
+   <details><summary>Como faço para marcar?</summary><p>Escolha o que quer em "Monte o seu horário" e envie pelo WhatsApp, ou chame direto no (19) 98139-2422.</p></details>
+   <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+   <details><summary>Qual o horário de funcionamento?</summary><p>Pergunte no WhatsApp quais dias e horários estão livres. Uma cliente conta que já foi atendida num domingo.</p></details>
+   <details><summary>Onde fica o salão?</summary><p>R. Chico de Paula, 915, no Centro de Mogi Guaçu.</p></details>
+   <details><summary>Que serviços vocês fazem?</summary><p>Nas avaliações e nas fotos aparecem corte, mechas e cor, e tratamentos. Para qualquer outro serviço, pergunte no WhatsApp.</p></details>
+   <details><summary>O Carlos explica o que vai fazer?</summary><p>É o que uma cliente conta no Google: ele explica tudo antes de começar.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="sec azul" id="onde">
+ <div class="wrap hor">
+  <div>
+   <span class="rot">Endereço</span>
+   <h2>Venha nos ver.</h2>
+   <address>R. Chico de Paula, 915<br>Centro, Mogi Guaçu · SP<br>CEP 13840-005</address>
+   <a class="tel" href="tel:+5519981392422">(19) 98139-2422</a>
+   <div class="botoes"><a class="btn" data-btn href="https://wa.me/5519981392422?text=Oi%2C%20Carlos%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+   <a class="btn vazado" data-btn href="https://maps.google.com/?cid=9789337583079699373" target="_blank" rel="noopener">Abrir no mapa</a></div>
+  </div>
+  <div data-entra="foto"><div class="pic"><img src="img/recepcao.jpg" width="1400" height="1050" loading="lazy" alt="Recepção do salão, com balcão claro e porta de vidro"></div></div>
+ </div>
+</section>
+</main>
+<footer class="rod"><p>Carlos Cardoso Cabeleireiros · R. Chico de Paula, 915 · Mogi Guaçu</p></footer>
+<a class="btn fixo" data-btn href="https://wa.me/5519981392422?text=Oi%2C%20Carlos%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar pelo WhatsApp</a>
+<script>
+(function(){var f=document.querySelector('.fixo');function t(){f.classList.toggle('on',window.scrollY>700)}addEventListener('scroll',t,{passive:true});t()})();
+</script>
+<script src="kit.js" defer></script>
+</body>
+</html>
